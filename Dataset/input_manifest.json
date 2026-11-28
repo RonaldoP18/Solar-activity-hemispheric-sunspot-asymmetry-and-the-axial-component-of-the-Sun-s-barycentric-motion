@@ -1,0 +1,52 @@
+[
+  {
+    "file": "ARS source segments.csv",
+    "bytes": 189110,
+    "sha256": "d61484f422391473e5ce286882c8f1be3f51f30eee005109d84fb3c83ddc8b83"
+  },
+  {
+    "file": "ARS.xlsx",
+    "bytes": 61294,
+    "sha256": "bb70aa190db30d36aea55440711f41c8b1d641782c674761218c014b20837ee4"
+  },
+  {
+    "file": "DHS.xlsx",
+    "bytes": 55917,
+    "sha256": "8506963170c11d56f6fd0b0debcd0db5904753bf0b834e577e1fad2bc804a535"
+  },
+  {
+    "file": "DRS.xlsx",
+    "bytes": 35357,
+    "sha256": "99a94a7fb3bdee2dcf2477634b551cca9d0aa65ba7193d28ea930b5db8b3e9ed"
+  },
+  {
+    "file": "EHS.xlsx",
+    "bytes": 105452,
+    "sha256": "81377f84fccca3e7b1f99575e5c38946125247db763faf7d7c2efd53c8540cce"
+  },
+  {
+    "file": "MOS and Cycles.xlsx",
+    "bytes": 137160,
+    "sha256": "33905895d86c289276c0e2be209a4dfd5a4f828f32d7a1cff234ccc380955a44"
+  },
+  {
+    "file": "SOURCES.csv",
+    "bytes": 1803,
+    "sha256": "95ac9c9dc334bb5605d1d91430843f6365005a2b85606181abdd71968e8e9f06"
+  },
+  {
+    "file": "de440.bsp",
+    "bytes": 119799808,
+    "sha256": "a4ce9bf9b3282becc9f4b2ac3cebe03a2ae7599981aabd7265fd8482fff7c4b5"
+  },
+  {
+    "file": "de441_part-1.bsp",
+    "bytes": 1651119104,
+    "sha256": "13757827f5db41b835a24bbd637488636ce79a8ca754062fed17844f7d5b618e"
+  },
+  {
+    "file": "de441_part-2.bsp",
+    "bytes": 1656830976,
+    "sha256": "3abb17dae2d78dd34880377544aacb54892104a0d4462b322cb9f4454d4887f6"
+  }
+]

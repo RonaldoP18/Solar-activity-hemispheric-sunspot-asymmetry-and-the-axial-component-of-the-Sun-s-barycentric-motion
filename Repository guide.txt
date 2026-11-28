@@ -1,0 +1,29 @@
+PACOTE ENXUTO PARA O REPOSITÓRIO
+
+Analysis code contém somente sete arquivos Python, README.md e requirements.txt.
+Todos esses nove arquivos devem integrar o repositório.
+
+Inclua também:
+- Dataset: as cinco planilhas de entrada, ARS source segments.csv, SOURCES.csv e input_manifest.json.
+- Axial motion series: Axial range MOS.csv, Axial range ARS.csv e Axial range DRS.csv.
+- Outputs: os 44 gráficos em PDF e os mesmos 44 em TIFF, os três CSVs de tabelas-resumo e seus README.txt, mantidos nas pastas atuais de cada análise.
+- Figures: os esquemas 1-2 e os PDFs das figuras 3-10, se desejar disponibilizar as figuras do artigo.
+- README.txt, este guia, .gitignore e os comandos de execução.
+
+Não inclua os kernels BSP, a pasta _work, __pycache__ nem os arquivos temporários de inspeção. As planilhas XLSX de resultados e cópias adicionais PNG das figuras são opcionais; os CSVs preservam os números usados nos cálculos. Os PDFs e TIFFs de Outputs estão incluídos no ZIP.
+
+Repository ready.zip reúne os códigos, dados documentados, tabelas-resumo, figuras do artigo e todos os PDFs e TIFFs de Outputs. A inclusão das figuras não transforma o pacote em submissão: o Word e o envio à revista permanecem separados.
+
+RESULTADOS SOLICITADOS
+Fourier analysis solar: 8 PDFs e 8 TIFFs e uma tabela com 20 picos por série, em CSV e XLSX.
+Fourier analysis axial: 12 PDFs e 12 TIFFs e uma tabela com 20 picos por grandeza e intervalo, em CSV e XLSX.
+wavelet coherence analysis: 24 mapas PDF e 24 TIFFs e uma tabela com 88 combinações de banda e grandeza, em CSV e XLSX.
+
+Cada pasta tem um README com as definições das colunas, unidades e limitações das médias. Não é necessário colocar todos esses mapas no manuscrito; são resultados completos para consulta.
+
+QUALIDADE DAS FIGURAS
+PDFs com fontes incorporadas; espectros vetoriais e mapas mistos com camada de coerência a 600 dpi. PDF e TIFF são exportados por padrão: 1000 dpi nos espectros e 600 dpi nos mapas. A opção --no-tiff gera somente os PDFs de análise. As figuras numeradas para o artigo continuam em Figures.
+
+FONTES DE ORIENTAÇÃO
+https://www.elsevier.com/en-in/about/policies-and-standards/author/artwork-and-media-instructions/artwork-formats-checklist
+https://www.elsevier.com/en-in/about/policies-and-standards/author/artwork-and-media-instructions/artwork-faq

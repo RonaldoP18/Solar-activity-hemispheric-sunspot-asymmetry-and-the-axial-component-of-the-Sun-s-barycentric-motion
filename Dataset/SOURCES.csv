@@ -1,0 +1,9 @@
+input_file,creator,source,doi_or_url,processing_used
+MOS and Cycles.xlsx,WDC-SILSO,International sunspot number version 2.0,https://www.sidc.be/SILSO/datafiles,Monthly means and source 13-month-smoothed values; Jan 1750-Jul 2026 analyzed.
+DHS.xlsx,WDC-SILSO; Uccle solar station,Monthly hemispheric sunspot numbers,https://www.sidc.be/SILSO/monthlyhemisphericplot,Supplied calibrated northern/southern monthly and source-smoothed columns; Jul 1950-Apr 2026.
+EHS.xlsx,Veronig et al. (2021),Hemispheric sunspot numbers 1874-2020,https://doi.org/10.1051/0004-6361/202141195,Supplied northern/southern monthly and source-smoothed columns; May 1874-Oct 2020.
+ARS.xlsx; ARS source segments.csv,Usoskin et al. (2025),First millennium BCE sunspot reconstruction,https://doi.org/10.1051/0004-6361/202555148,"Central annual estimates; original segment, historical-to-astronomical conversion and PCHIP verification."
+ARS.xlsx; ARS source segments.csv,Usoskin et al. (2026),First millennium CE sunspot reconstruction,https://doi.org/10.1051/0004-6361/202659038,Central annual estimates; original segment and PCHIP verification.
+ARS.xlsx; ARS source segments.csv,Usoskin et al. (2021),Annual 14C sunspot reconstruction 971-1899 CE,https://doi.org/10.1051/0004-6361/202140711,Central annual estimates; original segment and PCHIP verification.
+DRS.xlsx,Wu et al. (2018),Solar activity over nine millennia,https://doi.org/10.1051/0004-6361/201731892,Central decadal group sunspot estimates; supplied centers preserved.
+de440.bsp; de441_part-1.bsp; de441_part-2.bsp,JPL/NASA; Park et al. (2021),The JPL planetary and lunar ephemerides DE440 and DE441,https://doi.org/10.3847/1538-3881/abd414,Official kernels: https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/ ; hashes in Analysis code/Results/input_manifest.json.
