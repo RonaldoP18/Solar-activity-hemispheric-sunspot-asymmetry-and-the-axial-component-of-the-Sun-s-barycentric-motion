@@ -1,4 +1,4 @@
-# Solar activity and axial solar barycentric motion
+# Solar activity, hemispheric sunspot asymmetry, and the axial component of the Sun’s barycentric motion
 
 ## Reproducibility and execution guide
 
