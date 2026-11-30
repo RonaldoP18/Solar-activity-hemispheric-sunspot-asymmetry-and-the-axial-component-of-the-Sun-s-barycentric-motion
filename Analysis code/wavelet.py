@@ -7,7 +7,7 @@ Institution: Federal University of Rio Grande do Norte (UFRN)
 Program: Graduate Program in Aerospace Engineering (PPGEA)
 Research: Master's dissertation "Uma investigação sobre a influência planetária
 na variabilidade dos ciclos solares".
-Article: "Solar activity and the axial component of the Sun's barycentric motion".
+Article: "Solar activity, hemispheric sunspot asymmetry, and the axial component of the Sun’s barycentric motion".
 Purpose: Estimate solar-orbital wavelet coherence and export band statistics and maps.
 Method: Prepared MOS/ARS/DRS series; complex Morlet wavelet (omega0=6), 1/12-octave scales,
 Gaussian time smoothing and 0.6-octave scale smoothing. Significance uses 999
